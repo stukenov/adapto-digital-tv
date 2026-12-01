@@ -17,16 +17,16 @@
     "format:check": "prettier --check \"src/**/*.{ts,tsx}\""
   },
   "dependencies": {
-    "hls.js": "^1.7.3",
+    "hls.js": "^1.7.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-is": "^19.3.1",
-    "react-router-dom": "^7.18.4",
-    "styled-components": "^6.6.0"
+    "react-router-dom": "^7.18.7",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/styled-components": "^5.1.36",
     "jest": "^30.5.2",
