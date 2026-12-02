@@ -41,6 +41,10 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "eslint"
         update-types: ["version-update:semver-major"]
+      # next.config.js relies on withSentryConfig, which Sentry 11 no longer
+      # exports. Remove once the config is migrated.
+      - dependency-name: "@sentry/nextjs"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "gomod"
     directory: "/apps/hlsx"
     schedule:
